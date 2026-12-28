@@ -4,7 +4,7 @@
 
 I turn raw data into actionable insights through data analysis, statistical techniques, and business-focused reporting.
 
-💼 **Experience:** 2+ Years | WNS Global Services  
+💼 **Experience:** 3+ Years | WNS Global Services  
 🎓 **Education:** MCA  
 🏅 **Certification:** Microsoft PL-300 Certified  
 🛠️ **Skills:** SQL | Python | Power BI | DAX | Excel | Tableau | Databricks
